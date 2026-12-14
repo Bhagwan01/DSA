@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0133-clone-graph](https://github.com/Bhagwan01/DSA/tree/master/0133-clone-graph) |
 | [0199-binary-tree-right-side-view](https://github.com/Bhagwan01/DSA/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/Bhagwan01/DSA/tree/master/0200-number-of-islands) |
+| [0207-course-schedule](https://github.com/Bhagwan01/DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Bhagwan01/DSA/tree/master/0210-course-schedule-ii) |
 | [0226-invert-binary-tree](https://github.com/Bhagwan01/DSA/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Bhagwan01/DSA/tree/master/0230-kth-smallest-element-in-a-bst) |
@@ -150,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0133-clone-graph](https://github.com/Bhagwan01/DSA/tree/master/0133-clone-graph) |
 | [0199-binary-tree-right-side-view](https://github.com/Bhagwan01/DSA/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/Bhagwan01/DSA/tree/master/0200-number-of-islands) |
+| [0207-course-schedule](https://github.com/Bhagwan01/DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Bhagwan01/DSA/tree/master/0210-course-schedule-ii) |
 | [0226-invert-binary-tree](https://github.com/Bhagwan01/DSA/tree/master/0226-invert-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/Bhagwan01/DSA/tree/master/0301-remove-invalid-parentheses) |
@@ -459,6 +461,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/Bhagwan01/DSA/tree/master/0133-clone-graph) |
+| [0207-course-schedule](https://github.com/Bhagwan01/DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Bhagwan01/DSA/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/Bhagwan01/DSA/tree/master/0547-number-of-provinces) |
 | [0743-network-delay-time](https://github.com/Bhagwan01/DSA/tree/master/0743-network-delay-time) |
@@ -530,6 +533,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Topological Sort
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/Bhagwan01/DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Bhagwan01/DSA/tree/master/0210-course-schedule-ii) |
 | [0802-find-eventual-safe-states](https://github.com/Bhagwan01/DSA/tree/master/0802-find-eventual-safe-states) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/Bhagwan01/DSA/tree/master/1976-number-of-ways-to-arrive-at-destination) |
@@ -818,4 +822,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Bhagwan01/DSA/tree/master/0169-majority-element) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/Bhagwan01/DSA/tree/master/0207-course-schedule) |
 <!---LeetCode Topics End-->

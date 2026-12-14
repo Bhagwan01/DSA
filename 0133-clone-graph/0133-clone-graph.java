@@ -25,7 +25,7 @@ class Solution {
     }
     public Node helper(Node node){
         if(node==null){
-            return null;
+            return node;
         }
         if(map.containsKey(node)){
             return map.get(node);

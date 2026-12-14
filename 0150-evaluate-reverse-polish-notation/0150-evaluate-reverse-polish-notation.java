@@ -2,27 +2,28 @@ class Solution {
     public int evalRPN(String[] tokens) {
         Stack<String> st=new Stack<>();
         for(int i=0;i<tokens.length;i++){
-            String expres=tokens[i];
-            if(expres.equals("+") || expres.equals("-") || expres.equals("*") || expres.equals("/")){
-                int b=Integer.parseInt(st.pop());
-                int a=Integer.parseInt(st.pop());
-                int temp=0; 
-                if(expres.equals("+")){
-                    temp=a+b;
-                }else if( expres.equals("-")){
-                    temp=a-b;
-                }else if(expres.equals("*")){
-                    temp=a*b;
+            String curr=tokens[i];
+            if(curr.equals("+")||curr.equals("-")||curr.equals("*")||curr.equals("/")){
+                String a=st.pop();
+                String b=st.pop();
+                int aa=Integer.parseInt(a);
+                int bb=Integer.parseInt(b);
+                int res=1;
+                if(curr.equals("+")){
+                    res=bb+aa;
+                }else if(curr.equals("-")){
+                    res=bb-aa;
+                }else if(curr.equals("*")){
+                    res=bb*aa;
                 }else{
-                    temp=a/b;
+                    res=bb/aa;
                 }
-                String output=String.valueOf(temp);
-                st.push(output);
+                String ans=String.valueOf(res);
+                st.push(ans);
             }else{
-                 st.push(expres);
+                st.push(curr);
             }
         }
-        int ans=Integer.parseInt(st.peek());
-        return ans;
+        return Integer.parseInt(st.peek());
     }
 }

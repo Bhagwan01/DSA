@@ -1,27 +1,53 @@
 class Trie {
-    HashSet<String> set;
+    Node root;
 
     public Trie() {
-        set=new HashSet<>();
+        root=new Node();
     }
     
     public void insert(String word) {
-        set.add(word);
+        Node curr=root;
+        for(int i=0;i<word.length();i++){
+            char ch=word.charAt(i);
+            int idx=ch-'a';
+            if(curr.child[idx]==null){
+                curr.child[idx]=new Node();
+            }
+            curr=curr.child[idx];
+        }
+        curr.isEnd=true;
+        
     }
     
     public boolean search(String word) {
-        return set.contains(word);
+        Node curr=root;
+        for(int i=0;i<word.length();i++){
+            char ch=word.charAt(i);
+            int idx=ch-'a';
+            if(curr.child[idx]==null){
+                return false;
+            }
+            curr=curr.child[idx];
+        }
+        return curr.isEnd;
         
     }
     
     public boolean startsWith(String prefix) {
-        boolean ans=false;
-        for(String item:set){
-            if(item.startsWith(prefix)){
-                return true;
+        Node curr=root;
+        for(int i=0;i<prefix.length();i++){
+            char ch=prefix.charAt(i);
+            int idx=ch-'a';
+            if(curr.child[idx]==null){
+                return false;
             }
+            curr=curr.child[idx];
         }
-        return false;
+        return true;
+    }
+    class Node{
+        Node child[]=new Node[26];
+        boolean isEnd=false;
     }
 }
 

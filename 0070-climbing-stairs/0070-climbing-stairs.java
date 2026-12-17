@@ -1,30 +1,26 @@
 class Solution {
     public int climbStairs(int n) {
         int[] dp=new int[n+1];
-        Arrays.fill(dp,-1);
-        dp[0]=1;
-        for(int i=1;i<=n;i++){
-            int one=dp[i-1];
+        dp[n]=1;
+        for(int i=n-1;i>=0;i--){
+            int one=dp[i+1];
             int two=0;
-            if(i-2>=0){
-                two=dp[i-2];
+            if(i+2<=n){
+                two=dp[i+2];
             }
             dp[i]=one+two;
         }
-        return dp[n];
+        return dp[0];
     }
-    // public int helper(int n,int[] dp){
-    //     if(n<0){
-    //         return 0;
-    //     }
-    //     if(n==0){
-    //         return 1;
-    //     }
-    //     if(dp[n]!=-1){
-    //         return dp[n];
-    //     }
-    //     int one=helper(n-1,dp);
-    //     int two=helper(n-2,dp);
-    //     return dp[n]=one+two;
-    // }
+    public int helper(int i,int n){
+        if(i==n){
+            return 1;
+        }
+        int one=helper(i+1,n);
+        int two=0;
+        if(i+2<=n){
+            two=helper(i+2,n);
+        }
+        return one+two;
+    }
 }

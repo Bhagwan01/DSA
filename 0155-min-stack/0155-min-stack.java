@@ -1,33 +1,50 @@
 class MinStack {
-   int st;
-   int arr[];
-   int min[];
+    List<Integer> st;
+    int top;
+    Deque<Integer> dq;
+    int min;
+
     public MinStack() {
-        st=-1;
-        arr=new int[30000];
-        min=new int[30000];
+        st=new ArrayList<>();
+        top=-1;
+        dq=new ArrayDeque<>();
+        min=(int)1e9;
     }
     
     public void push(int value) {
-        st++;
-        arr[st]=value;
-        if(st==0){
-            min[st]=value;
+        if(st.isEmpty()){
+            dq.offerFirst(value);
+            min=value;
         }else{
-            min[st]=Math.min(value,min[st-1]);
+            int t=dq.peekFirst();
+            if(value<=t){
+                dq.offerFirst(value);
+                min=value;
+            }else{
+                dq.offerLast(value);
+            }
         }
+        
+        st.add(value);
+        top++;
     }
     
     public void pop() {
-        st--;
+        int ans=st.get(top);
+        if(ans==min){
+            dq.pollFirst();
+            min=dq.peekFirst();
+        }
+        st.remove(top);
+        top--;
     }
     
     public int top() {
-        return arr[st];
+        return st.get(top);
     }
     
     public int getMin() {
-        return min[st];
+        return min;
     }
 }
 

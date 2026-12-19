@@ -14,24 +14,17 @@
  * }
  */
 class Solution {
-    long min=Long.MIN_VALUE;
     public boolean isValidBST(TreeNode root) {
-        return helper(root);
+        return helper(root,Long.MAX_VALUE,Long.MIN_VALUE);
     }
-    public boolean helper(TreeNode node){
+    public boolean helper(TreeNode node,long max,long min){
         if(node==null){
             return true;
         }
-        if(!helper(node.left)){
+        if(node.val<=min || node.val>=max){
             return false;
         }
-        if(min>=node.val){
-            return false;
-        }
-        min=(long)node.val;
-        if(!helper(node.right)){
-            return false;
-        }
-        return true;
+        return helper(node.left,node.val,min)&& helper(node.right,max,node.val);
     }
+
 }

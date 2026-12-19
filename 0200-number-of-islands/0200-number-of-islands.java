@@ -1,26 +1,26 @@
 class Solution {
     public int numIslands(char[][] grid) {
-        boolean[][] visited=new boolean[grid.length][grid[0].length];
         int ans=0;
+        boolean[][] visited=new boolean[grid.length][grid[0].length];
         int[] row={-1,0,1,0};
         int[] col={0,1,0,-1};
         for(int i=0;i<grid.length;i++){
             for(int j=0;j<grid[0].length;j++){
-                if(visited[i][j]==false && grid[i][j]=='1'){
-                    dfs(i,j,row,col,visited,grid);
+                if(grid[i][j]=='1' && visited[i][j]==false){
+                    dfs(i,j,visited,grid,row,col);
                     ans++;
                 }
             }
         }
         return ans;
     }
-    public void dfs(int r,int c,int[] row,int[] col,boolean[][] visited,char[][] grid){
+    public void dfs(int r,int c,boolean[][] visited,char[][] grid,int[] row,int[] col){
         visited[r][c]=true;
         for(int i=0;i<4;i++){
-            int next_r=r+row[i];
-            int next_c=c+col[i];
-            if(next_r>=0 && next_r<grid.length && next_c>=0 && next_c<grid[0].length && grid[next_r][next_c]=='1' && visited[next_r][next_c]==false){
-                dfs(next_r,next_c,row,col,visited,grid);
+            int nr=r+row[i];
+            int nc=c+col[i];
+            if(nr>=0 && nr<grid.length && nc>=0 && nc<grid[0].length && visited[nr][nc]==false && grid[nr][nc]=='1'){
+                dfs(nr,nc,visited,grid,row,col);
             }
         }
     }

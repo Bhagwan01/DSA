@@ -7,14 +7,13 @@ class Solution {
             if(nums[mid]==target){
                 return mid;
             }else if(nums[st]<=nums[mid]){
-                if(nums[st]<=target && target<=nums[mid]){
+                if(target>=nums[st] && target<=nums[mid]){
                     end=mid-1;
-
                 }else{
                     st=mid+1;
                 }
             }else{
-                if(nums[mid]<=target && target<=nums[end]){
+                if(target>=nums[mid]&& target<=nums[end]){
                     st=mid+1;
                 }else{
                     end=mid-1;
@@ -22,6 +21,5 @@ class Solution {
             }
         }
         return -1;
-        
     }
 }

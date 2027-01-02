@@ -17,7 +17,7 @@ class Solution {
          if(freq[s.charAt(i)-'A']>=0){
             count++;
          }
-        System.out.println(count+" "+i);
+        //System.out.println(count+" "+i);
          while(count>=t.length()){
             if(i-st+1<=ans){
                 ans=Math.min(ans,i-st+1);
